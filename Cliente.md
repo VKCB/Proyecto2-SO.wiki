@@ -14,10 +14,10 @@ El cliente representa el punto de partida de todo el flujo de procesamiento. Su 
 
     
 4. **Envío del archivo cifrado:**
-   -El archivo se envía en bloques de 1024 bytes, ya cifrados.Cada bloque es transmitido al servidor a través del socket abierto.
+   - El archivo se envía en bloques de 1024 bytes, ya cifrados.Cada bloque es transmitido al servidor a través del socket abierto.
 
 4. **Cierre de la conexión:**
-   -Una vez que se ha transmitido todo el contenido, el cliente cierra la conexión de manera ordenada. Se imprime un mensaje indicando que el archivo ha sido enviado exitosamente.
+   - Una vez que se ha transmitido todo el contenido, el cliente cierra la conexión de manera ordenada. Se imprime un mensaje indicando que el archivo ha sido enviado exitosamente.
 
 -----------------------------
 
