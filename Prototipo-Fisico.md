@@ -20,6 +20,6 @@ A continuación se muestra el prototipo final
   &nbsp;&nbsp;&nbsp;
   <img src="https://media.discordapp.net/attachments/1381836702536175708/1387317962247245915/photo_5105081622646075164_y2.jpg?ex=685ce809&is=685b9689&hm=2ea1aab322337c2265d899a13c218d2675a3f3c9ea995ac0dcfce6e197170987&=&format=webp" alt="Vista lateral" width="250">
   &nbsp;&nbsp;&nbsp;
-  <img src="images/prototipo_real.png" alt="Prototipo ensamblado" width="250">
+  <img src="images/prototipo_real.png" alt="Prototipo ensamblado" width="200">
 </p>
  
