@@ -3,6 +3,6 @@
 
 ***
 
-### Diagrama de sequencia
+### Diagrama de secuencia
 
 ![](https://media.discordapp.net/attachments/1381836702536175708/1387334486890381312/Diagrama_RoboticTEC.png?ex=685cf76d&is=685ba5ed&hm=39579e4ed06bbd2f96cccda2cf4d4f4cca1530745da6a6029a8392465eff65e3&=&format=webp&quality=lossless&width=2107&height=1104)
