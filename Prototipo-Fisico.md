@@ -1,7 +1,7 @@
 
 El prototipo del brazo robótico mrobot está basado en el video [https://www.youtube.com/watch?v=WtUIBxfddjw](https://www.youtube.com/watch?v=WtUIBxfddjw).
 
-El dispositivo se conecta al computador mediante USB, lo que permite la comunicación directa con el sistema operativo.
+El dispositivo se conecta a la computadora mediante USB, lo que permite la comunicación directa con el sistema operativo.
 
 Para controlar el hardware, desarrollamos desde cero un driver de dispositivo tipo carácter en Linux que:
 
