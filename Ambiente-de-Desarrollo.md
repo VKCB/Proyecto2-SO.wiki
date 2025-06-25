@@ -16,7 +16,7 @@ El proyecto **RoboticTEC** se desarrolló en un entorno Linux sin máquinas virt
 | Componente                  | Lenguaje                  | Uso principal                            |
 |----------------------------|---------------------------|----------------------------------------|
 | Biblioteca, Cliente, Servidor y Driver Kernel | C                         | Desarrollo de código base y driver para Linux  |
-| Firmware del prototipo      | Arduino (C)             | Control de servomotores y stepper del prototipo físico  |
+| Firmware del prototipo      | Arduino             | Control de servomotores y stepper del prototipo físico  |
 | Automatización             | Bash                      | Scripts para compilación y pruebas automáticas   |
 
 ---
