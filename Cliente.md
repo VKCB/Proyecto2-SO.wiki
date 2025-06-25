@@ -2,12 +2,15 @@ El cliente representa el punto de partida de todo el flujo de procesamiento. Su 
 
 
 ### Funcionamiento General
+1. **Lectura del archivo desde disco:**
+   - El cliente recibe como argumento la ruta de un archivo de texto plano que será procesado.Se abre el archivo y se lee en bloques para facilitar el manejo eficiente de la memoria.
 
-   Lectura del archivo desde disco: El cliente recibe como argumento la ruta de un archivo de texto plano que será procesado.Se abre el archivo y se lee en bloques para facilitar el manejo eficiente de la memoria.
+ 2. ** Cifrado XOR:**
+   -  Antes de enviar los datos, el contenido se cifra utilizando una operación XOR con una clave predefinida (KEY). Esta técnica actúa como una capa de codificación ligera para simular privacidad en la transmisión.
 
-    Cifrado XOR: Antes de enviar los datos, el contenido se cifra utilizando una operación XOR con una clave predefinida (KEY). Esta técnica actúa como una capa de codificación ligera para simular privacidad en la transmisión.
-
-    Conexión con el servidor: El cliente establece una conexión TCP hacia el servidor usando sockets. El servidor debe estar escuchando previamente en el puerto especificado (PORT), definido en el archivo Cliente.h.
+    
+ 3. ** Conexión con el servidor:**
+   -  El cliente establece una conexión TCP hacia el servidor usando sockets. El servidor debe estar escuchando previamente en el puerto especificado (PORT), definido en el archivo Cliente.h.
 
     Envío del archivo cifrado: El archivo se envía en bloques de 1024 bytes, ya cifrados.Cada bloque es transmitido al servidor a través del socket abierto.
 
