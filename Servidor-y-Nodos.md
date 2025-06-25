@@ -67,7 +67,7 @@ Todo el sistema se ejecuta localmente utilizando `localhost`. Para iniciar los n
 # Iniciar los nodos (cada uno en una terminal o en segundo plano)
 ./nodo 5001 &
 ./nodo 5002 &
-./nodo 5003 &
+./nodo 5003 
 
 # Iniciar el servidor
 ./servidor
