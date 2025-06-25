@@ -1,4 +1,4 @@
-#  Documentación de RoboticTEC
+
 
 Bienvenido a la wiki oficial del proyecto **RoboticTEC**. 
 
