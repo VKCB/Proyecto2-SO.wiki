@@ -1,5 +1,5 @@
 
-El proyecto **RoboticTEC** se desarrolló en un entorno Linux **real y local**, sin máquinas virtuales, integrando programación de bajo nivel (drivers de kernel), aplicaciones de usuario y control físico con Arduino, todo conectado mediante USB. A continuación, se detalla el ambiente de desarrollo y herramientas utilizadas:
+El proyecto **RoboticTEC** se desarrolló en un entorno Linux sin máquinas virtuales, integrando programación de bajo nivel (drivers de kernel), aplicaciones de usuario y control físico con Arduino, todo conectado mediante USB. A continuación, se detalla el ambiente de desarrollo y herramientas utilizadas:
 
 ---
 
