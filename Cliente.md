@@ -9,12 +9,15 @@ El cliente representa el punto de partida de todo el flujo de procesamiento. Su 
    -  Antes de enviar los datos, el contenido se cifra utilizando una operación XOR con una clave predefinida (KEY). Esta técnica actúa como una capa de codificación ligera para simular privacidad en la transmisión.
 
     
- 3. ** Conexión con el servidor:**
+3. **Conexión con el servidor:**
    -  El cliente establece una conexión TCP hacia el servidor usando sockets. El servidor debe estar escuchando previamente en el puerto especificado (PORT), definido en el archivo Cliente.h.
 
-    Envío del archivo cifrado: El archivo se envía en bloques de 1024 bytes, ya cifrados.Cada bloque es transmitido al servidor a través del socket abierto.
+    
+4. **Envío del archivo cifrado:**
+   -El archivo se envía en bloques de 1024 bytes, ya cifrados.Cada bloque es transmitido al servidor a través del socket abierto.
 
-    Cierre de la conexión:Una vez que se ha transmitido todo el contenido, el cliente cierra la conexión de manera ordenada. Se imprime un mensaje indicando que el archivo ha sido enviado exitosamente.
+4. **Cierre de la conexión:**
+   -Una vez que se ha transmitido todo el contenido, el cliente cierra la conexión de manera ordenada. Se imprime un mensaje indicando que el archivo ha sido enviado exitosamente.
 
 -----------------------------
 
