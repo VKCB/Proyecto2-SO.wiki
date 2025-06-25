@@ -61,7 +61,7 @@ El proyecto **RoboticTEC** se desarrolló en un entorno Linux sin máquinas virt
 
 ###  Repositorio y Control de Versiones
 
-- El código fuente está alojado en GitHub:  
+-  El desarrollo completo del proyecto está disponible en GitHub
   [https://github.com/VKCB/Proyecto2-SO.git](https://github.com/VKCB/Proyecto2-SO.git)  
 - Uso de `git` para gestión de versiones y coordinación entre integrantes del equipo
 
