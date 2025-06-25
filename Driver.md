@@ -1,0 +1,1 @@
+El driver que se implemento realiza la comunicacion entre el sistema operativo, en el caso Linux, y el hardware encargado de la simulacion de digitar la palabra con el RoboticTEC en un teclado digital. Este driver se implemento como un  modulo de Kernel LKM que es capaz de realizar las funciones en la lista open(), write(), release().
