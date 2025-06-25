@@ -15,8 +15,6 @@ Este enfoque modular permite que aplicaciones en espacio usuario interactúen f�
 
 A continuación se muestra el prototipo final
 
-<h3 align="center">Prototipo físico - Vistas</h3>
-
 <p align="center">
   <img src="https://media.discordapp.net/attachments/1381836702536175708/1387317597070168095/photo_5107244808694509442_y1.jpg?ex=685ce7b2&is=685b9632&hm=9dec63e8c4a0c068cdd16359b2e2a7bd0892527d9aa74fac37b579fcb9ac0550&=&format=webp" alt="Vista frontal" width="250">
   &nbsp;&nbsp;&nbsp;
