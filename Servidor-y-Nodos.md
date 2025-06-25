@@ -34,30 +34,30 @@ El sistema se construyó bajo una arquitectura cliente-servidor distribuida, don
 
 El servidor coordina la recepción, procesamiento y unificación de los datos:
 
-   **Inicialización y conexión:** Crea un socket TCP que escucha conexiones del cliente y recibe el archivo cifrado.
+   Inicialización y conexión: Crea un socket TCP que escucha conexiones del cliente y recibe el archivo cifrado.
 
-    **Descifrado:** Aplica XOR para descifrar el archivo recibido y guarda el texto en disco.
+    Descifrado: Aplica XOR para descifrar el archivo recibido y guarda el texto en disco.
 
-    **División del texto:** Divide el archivo en líneas para repartirlo equitativamente entre los tres nodos.
+    División del texto: Divide el archivo en líneas para repartirlo equitativamente entre los tres nodos.
 
-    **Envío a nodos:** Mediante la función enviar_a_nodo(), conecta con cada nodo vía socket TCP y envía el fragmento correspondiente.
+    Envío a nodos: Mediante la función enviar_a_nodo(), conecta con cada nodo vía socket TCP y envía el fragmento correspondiente.
 
-    **Recepción y combinación:** Recibe de cada nodo el conteo de palabras y las combina en una estructura global.
+    Recepción y combinación: Recibe de cada nodo el conteo de palabras y las combina en una estructura global.
 
-    **Interacción con Mrobot:** Usa la biblioteca Mrobot.h para enviar las coordenadas necesarias que permiten al robot escribir la palabra más repetida.
+    Interacción con Mrobot: Usa la biblioteca Mrobot.h para enviar las coordenadas necesarias que permiten al robot escribir la palabra más repetida.
 
 
 ## Código de los Nodos
 
 Cada nodo actúa como un servidor independiente que procesa su fragmento:
 
-    **Escucha en puerto propio:** Abre un socket TCP y espera conexión del servidor.
+    Escucha en puerto propio: Abre un socket TCP y espera conexión del servidor.
 
-    **Recepción del fragmento:** Recibe el texto fragmentado enviado por el servidor.
+    Recepción del fragmento: Recibe el texto fragmentado enviado por el servidor.
 
-    **Procesamiento:** Convierte palabras a minúsculas, ignora palabras de menos de dos letras y cuenta la frecuencia de cada palabra única.
+    Procesamiento: Convierte palabras a minúsculas, ignora palabras de menos de dos letras y cuenta la frecuencia de cada palabra única.
 
-    **Envió de resultados:** Envía al servidor la lista de palabras y sus frecuencias.
+    Envió de resultados: Envía al servidor la lista de palabras y sus frecuencias.
 
 ### Ejecución Local
 
