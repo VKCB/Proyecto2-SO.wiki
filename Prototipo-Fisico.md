@@ -16,10 +16,9 @@ Este enfoque modular permite que aplicaciones en espacio usuario interactúen f�
 A continuación se muestra el prototipo final
 
 <p align="center">
-  <img src="https://media.discordapp.net/attachments/1381836702536175708/1387317597070168095/photo_5107244808694509442_y1.jpg?ex=685ce7b2&is=685b9632&hm=9dec63e8c4a0c068cdd16359b2e2a7bd0892527d9aa74fac37b579fcb9ac0550&=&format=webp" alt="Vista frontal" width="250">
+  <img src="https://media.discordapp.net/attachments/1381836702536175708/1387317597070168095/photo_5107244808694509442_y1.jpg?ex=685ce7b2&is=685b9632&hm=9dec63e8c4a0c068cdd16359b2e2a7bd0892527d9aa74fac37b579fcb9ac0550&=&format=webp" alt="Vista frontal" width="200">
   &nbsp;&nbsp;&nbsp;
-  <img src="https://media.discordapp.net/attachments/1381836702536175708/1387317962247245915/photo_5105081622646075164_y2.jpg?ex=685ce809&is=685b9689&hm=2ea1aab322337c2265d899a13c218d2675a3f3c9ea995ac0dcfce6e197170987&=&format=webp" alt="Vista lateral" width="250">
+  <img src="https://media.discordapp.net/attachments/1381836702536175708/1387317962247245915/photo_5105081622646075164_y2.jpg?ex=685ce809&is=685b9689&hm=2ea1aab322337c2265d899a13c218d2675a3f3c9ea995ac0dcfce6e197170987&=&format=webp" alt="Vista lateral" width="200">
   &nbsp;&nbsp;&nbsp;
-  <img src="images/prototipo_real.png" alt="Prototipo ensamblado" width="200">
 </p>
  
