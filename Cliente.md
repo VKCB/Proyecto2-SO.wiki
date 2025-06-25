@@ -1,7 +1,7 @@
 El cliente representa el punto de partida de todo el flujo de procesamiento. Su función principal es leer un archivo desde el sistema local, cifrar su contenido con una operación XOR y enviarlo al servidor mediante una conexión TCP. Este paso inicial activa el resto del sistema distribuido.
 
 
-##Funcionamiento General
+### Funcionamiento General
 
    Lectura del archivo desde disco: El cliente recibe como argumento la ruta de un archivo de texto plano que será procesado.Se abre el archivo y se lee en bloques para facilitar el manejo eficiente de la memoria.
 
