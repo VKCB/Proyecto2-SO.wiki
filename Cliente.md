@@ -5,7 +5,7 @@ El cliente representa el punto de partida de todo el flujo de procesamiento. Su 
 1. **Lectura del archivo desde disco:**
    - El cliente recibe como argumento la ruta de un archivo de texto plano que será procesado.Se abre el archivo y se lee en bloques para facilitar el manejo eficiente de la memoria.
 
-2. ** Cifrado XOR:**
+2. **Cifrado XOR:**
    -  Antes de enviar los datos, el contenido se cifra utilizando una operación XOR con una clave predefinida (KEY). Esta técnica actúa como una capa de codificación ligera para simular privacidad en la transmisión.
 
     
